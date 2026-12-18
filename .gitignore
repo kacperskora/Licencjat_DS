@@ -233,3 +233,7 @@ datasets/
 *.pkl
 *.pickle
 *.joblib
+
+# Wykresy 
+*.png
+*.pdf
